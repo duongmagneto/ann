@@ -57,7 +57,7 @@ export default function Home() {
         </div>
         <div className="relative max-w-7xl mx-auto px-6 text-center">
           <h1 className="font-display text-4xl md:text-6xl text-white mb-6 leading-tight">
-           ANN Nguyen Solutions
+           ANN Nguyen Solutions for Values
           </h1>
           <p className="text-xl text-white/95 max-w-2xl mx-auto mb-6">
             Our expertise extends to new energy engineering, with a focus on
@@ -264,12 +264,6 @@ export default function Home() {
               >
                 ngocnt@annts.vn
               </a>
-              <a
-                href="mailto:ngoc.nguyenthai@annts.vn"
-                className="text-ann-red hover:underline block mt-1"
-              >
-                ngoc.nguyenthai@annts.vn
-              </a>
             </div>
             <div>
               <h3 className="font-display text-lg text-ann-blue mb-3">
@@ -278,12 +272,6 @@ export default function Home() {
               <a
                 href="tel:+842862729297"
                 className="text-ann-red hover:underline block"
-              >
-                +84 2862729297
-              </a>
-              <a
-                href="tel:+842862729297"
-                className="text-ann-red hover:underline block mt-1"
               >
                 +84 2862729297
               </a>
