@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ann-blue: #003366;
+  --ann-blue-dark: #001f3f;
+  --ann-blue-light: #0055a4;
+  --ann-red: #c41e3a;
+  --ann-red-dark: #9a1830;
+  --ann-red-light: #e63950;
+}
+
+body {
+  @apply text-gray-800;
+}
+
+/* Smooth scroll for anchor links */
+html {
+  scroll-behavior: smooth;
+}
